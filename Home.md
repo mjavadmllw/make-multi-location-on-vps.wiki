@@ -1,7 +1,7 @@
 # 🏠 صفحه اصلی ویکی - راهنمای چندموقعیتی VPS  
 
 **🔗 لینک‌های سریع:**  
-[📖 مستندات فارسی](#) | [🌍 English Version](English-Documentation) | [❓ سوالات متداول](FAQ)  
+[📖 مستندات فارسی](#) | [🌍 English Version](English-Documentation) | [❓ سوالات متداول](FAQ-en)  
 
 ---
 
