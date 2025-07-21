@@ -35,6 +35,7 @@ curl -L -o warp-plus.zip https://github.com/bepass-org/warp-plus/releases/downlo
 ```bash
 sudo apt install unzip
 unzip warp-plus.zip
+chmod +x warp-plus
 ```
 
 ### 3. Create Systemd service
